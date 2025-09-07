@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio - Développeur Web</title>
+      <link rel="stylesheet" href="index.css"></link>
+
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">Alex GALLEY</div>
+            <ul class="nav-links">
+                <li><a onclick="showSection('accueil')">Accueil</a></li>
+                <li><a onclick="showSection('apropos')">À propos</a></li>
+                <li><a onclick="showSection('competences')">Compétences</a></li>
+                <li><a onclick="showSection('projets')">Projets</a></li>
+                <li><a onclick="showSection('hobbies')">Hobbies</a></li>
+                <li><a onclick="showSection('contact')">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="section active">
+        <div class="container">
+            <div class="hero">
+                <h1>Bonjour, je suis Alex GALLEY</h1>
+                <p>Développeur Web Full-Stack passionné par la création d'expériences numériques exceptionnelles</p>
+                <button class="cta-button" onclick="showSection('apropos')">Découvrir mon parcours</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="apropos" class="section">
+        <div class="container">
+            <h2 class="section-title">À propos de moi</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>Mon parcours</h3>
+                    <p>Diplômé en informatique avec 3 ans d'expérience en développement web. J'ai travaillé sur diverses technologies et frameworks pour créer des applications web modernes et performantes.</p>
+                </div>
+                <div class="card">
+                    <h3>Ma passion</h3>
+                    <p>Passionné par l'innovation technologique, j'aime résoudre des problèmes complexes et créer des solutions élégantes. Je crois fermement au pouvoir de la technologie pour améliorer notre quotidien.</p>
+                </div>
+                <div class="card">
+                    <h3>Mes valeurs</h3>
+                    <p>Excellence, créativité et collaboration sont au cœur de ma démarche professionnelle. J'attache une grande importance à la qualité du code et à l'expérience utilisateur.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="section">
+        <div class="container">
+            <h2 class="section-title">Mes Compétences</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill">
+                        <div class="skill-name">HTML/CSS</div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-name">JavaScript</div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-name">React</div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill">
+                        <div class="skill-name">Node.js</div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-name">Python</div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 70%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-name">MongoDB</div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 65%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Outils</h3>
+                    <div class="skill">
+                        <div class="skill-name">Git</div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-name">Docker</div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 60%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-name">AWS</div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 55%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets" class="section">
+        <div class="container">
+            <h2 class="section-title">Mes Projets</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-image">📱 Application E-commerce</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Plateforme E-commerce</h3>
+                        <p class="project-description">Application web complète avec panier d'achat, système de paiement et gestion des commandes.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Stripe</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">🎵 Streaming Musical</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Application de Streaming</h3>
+                        <p class="project-description">Plateforme de streaming musical avec playlists personnalisées et recommandations automatiques.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">AWS S3</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">📊 Dashboard Analytics</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Dashboard Analytics</h3>
+                        <p class="project-description">Tableau de bord interactif pour visualiser et analyser les données de vente en temps réel.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">D3.js</span>
+                            <span class="tech-tag">Redis</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Hobbies -->
+    <section id="hobbies" class="section">
+        <div class="container">
+            <h2 class="section-title">Mes Hobbies & Activités</h2>
+            <div class="hobbies-grid">
+                <div class="hobby-card">
+                    <div class="hobby-icon">🏀</div>
+                    <h3>Basketball</h3>
+                    <p>Pratique régulière en club depuis 8 ans. Le sport m'apporte discipline, esprit d'équipe et dépassement de soi.</p>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">📚</div>
+                    <h3>Lecture Tech</h3>
+                    <p>Passionné par les livres sur l'innovation technologique et les méthodes de développement agile.</p>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">🎸</div>
+                    <h3>Guitare</h3>
+                    <p>Amateur de guitare acoustique, j'aime jouer du blues et du rock. La musique stimule ma créativité.</p>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">🌱</div>
+                    <h3>Jardinage</h3>
+                    <p>Culture d'un petit potager bio. Cette activité m'apporte patience et connection avec la nature.</p>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">🎮</div>
+                    <h3>Gaming</h3>
+                    <p>Développement de jeux indépendants pendant mon temps libre. Passion pour la création ludique.</p>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">✈️</div>
+                    <h3>Voyages</h3>
+                    <p>Exploration de nouvelles cultures et découverte de différentes approches technologiques dans le monde.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contactez-moi</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="nom">Nom complet *</label>
+                    <input type="text" id="nom" name="nom" required>
+                    <div class="error-message">Veuillez saisir votre nom</div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Adresse email *</label>
+                    <input type="email" id="email" name="email" required>
+                    <div class="error-message">Veuillez saisir une adresse email valide</div>
+                </div>
+                <div class="form-group">
+                    <label for="telephone">Téléphone</label>
+                    <input type="tel" id="telephone" name="telephone">
+                    <div class="error-message">Veuillez saisir un numéro de téléphone valide</div>
+                </div>
+                <div class="form-group">
+                    <label for="sujet">Sujet de la demande *</label>
+                    <select id="sujet" name="sujet" required>
+                        <option value="">Sélectionnez un sujet</option>
+                        <option value="collaboration">Proposition de collaboration</option>
+                        <option value="emploi">Opportunité d'emploi</option>
+                        <option value="freelance">Mission freelance</option>
+                        <option value="conseil">Demande de conseil</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                    <div class="error-message">Veuillez sélectionner un sujet</div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <div class="error-message">Veuillez saisir votre message (minimum 10 caractères)</div>
+                </div>
+                <button type="submit" class="submit-btn">Envoyer le message</button>
+            </form>
+        </div>
+    </section>
+
+    <script>
+        // Navigation entre les sections
+        function showSection(sectionName) {
+            // Masquer toutes les sections
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Afficher la section demandée
+            const targetSection = document.getElementById(sectionName);
+            if (targetSection) {
+                targetSection.classList.add('active');
+            }
+            
+            // Effet de scroll smooth pour la navigation
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Animation des barres de compétences au chargement
+        function animateSkillBars() {
+            const skillBars = document.querySelectorAll('.skill-progress');
+            skillBars.forEach((bar, index) => {
+                setTimeout(() => {
+                    bar.style.animation = 'fillSkill 2s ease-in-out forwards';
+                }, index * 200);
+            });
+        }
+
+        // Validation du formulaire
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            let isValid = true;
+            const formGroups = this.querySelectorAll('.form-group');
+            
+            // Supprimer les erreurs précédentes
+            formGroups.forEach(group => {
+                group.classList.remove('error');
+            });
+            
+            // Validation du nom
+            const nom = document.getElementById('nom');
+            if (!nom.value.trim() || nom.value.trim().length < 2) {
+                nom.parentElement.classList.add('error');
+                isValid = false;
+            }
+            
+            // Validation de l'email
+            const email = document.getElementById('email');
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!email.value.trim() || !emailRegex.test(email.value)) {
+                email.parentElement.classList.add('error');
+                isValid = false;
+            }
+            
+            // Validation du téléphone (optionnel mais format si rempli)
+            const telephone = document.getElementById('telephone');
+            if (telephone.value.trim()) {
+                const phoneRegex = /^[\d\s\-\+\(\)\.]{10,}$/;
+                if (!phoneRegex.test(telephone.value.trim())) {
+                    telephone.parentElement.classList.add('error');
+                    isValid = false;
+                }
+            }
+            
+            // Validation du sujet
+            const sujet = document.getElementById('sujet');
+            if (!sujet.value) {
+                sujet.parentElement.classList.add('error');
+                isValid = false;
+            }
+            
+            // Validation du message
+            const message = document.getElementById('message');
+            if (!message.value.trim() || message.value.trim().length < 10) {
+                message.parentElement.classList.add('error');
+                isValid = false;
+            }
+            
+            // Si le formulaire est valide
+            if (isValid) {
+                // Simuler l'envoi du formulaire
+                const submitBtn = this.querySelector('.submit-btn');
+                const originalText = submitBtn.textContent;
+                
+                submitBtn.textContent = 'Envoi en cours...';
+                submitBtn.disabled = true;
+                
+                setTimeout(() => {
+                    alert('✅ Message envoyé avec succès ! Je vous répondrai dans les plus brefs délais.');
+                    this.reset();
+                    submitBtn.textContent = originalText;
+                    submitBtn.disabled = false;
+                }, 1500);
+            }
+        });
+
+        // Animation d'entrée lors du changement de section
+        function addSectionAnimation() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animation = 'fadeInUp 0.8s ease-out';
+                    }
+                });
+            });
+            
+            document.querySelectorAll('.card, .project-card, .hobby-card').forEach(el => {
+                observer.observe(el);
+            });
+        }
+
+        // Effet de survol sur les projets
+        function addProjectHoverEffect() {
+            const projectCards = document.querySelectorAll('.project-card');
+            
+            projectCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.05) rotateY(5deg)';
+                    this.style.boxShadow = '0 20px 40px rgba(0,0,0,0.2)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1) rotateY(0deg)';
+                    this.style.boxShadow = '0 10px 30px rgba(0,0,0,0.1)';
+                });
+            });
+        }
+
+        // Effet parallax léger sur le hero
+        function addParallaxEffect() {
+            window.addEventListener('scroll', () => {
+                const scrolled = window.pageYOffset;
+                const hero = document.querySelector('.hero');
+                if (hero && document.getElementById('accueil').classList.contains('active')) {
+                    hero.style.transform = `translateY(${scrolled * 0.5}px)`;
+                }
+            });
+        }
+
+        // Initialisation au chargement de la page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animer les barres de compétences après un délai
+            setTimeout(animateSkillBars, 1000);
+            
+            // Ajouter les animations et effets
+            addSectionAnimation();
+            addProjectHoverEffect();
+            addParallaxEffect();
+            
+            // Ajouter un effet de typing sur le titre principal
+            const heroTitle = document.querySelector('.hero h1');
+            const titleText = heroTitle.textContent;
+            heroTitle.textContent = '';
+            
+            let index = 0;
+            function typeTitle() {
+                if (index < titleText.length) {
+                    heroTitle.textContent += titleText.charAt(index);
+                    index++;
+                    setTimeout(typeTitle, 100);
+                }
+            }
+            
+            setTimeout(typeTitle, 1000);
+        });
+
+        // Ajout d'un effet de particules léger (optionnel)
+        function createParticles() {
+            const particlesContainer = document.createElement('div');
+            particlesContainer.style.cssText = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                pointer-events: none;
+                z-index: -1;
+            `;
+            document.body.appendChild(particlesContainer);
+            
+            for (let i = 0; i < 50; i++) {
+                const particle = document.createElement('div');
+                particle.style.cssText = `
+                    position: absolute;
+                    width: 2px;
+                    height: 2px;
+                    background: rgba(255, 255, 255, 0.1);
+                    border-radius: 50%;
+                    animation: float ${Math.random() * 20 + 10}s infinite linear;
+                    left: ${Math.random() * 100}%;
+                    top: ${Math.random() * 100}%;
+                `;
+                particlesContainer.appendChild(particle);
+            }
+            
+            // Ajouter l'animation CSS pour les particules
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes float {
+                    0% { transform: translateY(0px) rotate(0deg); opacity: 0; }
+                    10% { opacity: 1; }
+                    90% { opacity: 1; }
+                    100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+                }
+            `;
+            document.head.appendChild(style);
+        }
+        
+        // Créer les particules après le chargement
+        setTimeout(createParticles, 2000);
+
+        // Easter egg : Konami Code
+        let konamiCode = [];
+        const konamiSequence = [38, 38, 40, 40, 37, 39, 37, 39, 66, 65]; // ↑↑↓↓←→←→BA
+        
+        document.addEventListener('keydown', function(e) {
+            konamiCode.push(e.keyCode);
+            if (konamiCode.length > konamiSequence.length) {
+                konamiCode.shift();
+            }
+            
+            if (konamiCode.toString() === konamiSequence.toString()) {
+                // Effet spécial quand le code Konami est entré
+                document.body.style.animation = 'rainbow 2s infinite';
+                setTimeout(() => {
+                    document.body.style.animation = '';
+                    alert('🎉 Code secret activé ! Vous avez découvert l\'Easter egg !');
+                }, 2000);
+                
+                // Ajouter l'animation rainbow
+                const rainbowStyle = document.createElement('style');
+                rainbowStyle.textContent = `
+                    @keyframes rainbow {
+                        0% { filter: hue-rotate(0deg); }
+                        100% { filter: hue-rotate(360deg); }
+                    }
+                `;
+                document.head.appendChild(rainbowStyle);
+                konamiCode = [];
+            }
+        });
+
+        // Ajout d'un mode sombre/clair (toggle)
+        function createThemeToggle() {
+            const toggleButton = document.createElement('button');
+            toggleButton.innerHTML = '🌓';
+            toggleButton.style.cssText = `
+                position: fixed;
+                bottom: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+                border-radius: 50%;
+                border: none;
+                background: rgba(255, 255, 255, 0.9);
+                font-size: 1.5rem;
+                cursor: pointer;
+                z-index: 1001;
+                transition: all 0.3s ease;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            `;
+            
+            toggleButton.addEventListener('click', function() {
+                document.body.classList.toggle('dark-mode');
+                this.innerHTML = document.body.classList.contains('dark-mode') ? '☀️' : '🌓';
+            });
+            
+            document.body.appendChild(toggleButton);
+            
+            // Ajouter les styles du mode sombre
+            const darkModeStyles = document.createElement('style');
+            darkModeStyles.textContent = `
+                body.dark-mode {
+                    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+                }
+                
+                body.dark-mode .card,
+                body.dark-mode .contact-form,
+                body.dark-mode .project-card {
+                    background: rgba(52, 73, 94, 0.9);
+                    color: white;
+                }
+                
+                body.dark-mode .card h3,
+                body.dark-mode .project-title {
+                    color: #3498db;
+                }
+                
+                body.dark-mode .card p,
+                body.dark-mode .project-description {
+                    color: #bdc3c7;
+                }
+                
+                body.dark-mode nav {
+                    background: rgba(52, 73, 94, 0.95);
+                }
+                
+                body.dark-mode .nav-links a {
+                    color: white;
+                }
+                
+                body.dark-mode .nav-links a:hover {
+                    color: #3498db;
+                }
+                
+                body.dark-mode .logo {
+                    color: #3498db;
+                }
+                
+                body.dark-mode .form-group input,
+                body.dark-mode .form-group textarea,
+                body.dark-mode .form-group select {
+                    background: rgba(44, 62, 80, 0.8);
+                    color: white;
+                    border-color: #34495e;
+                }
+                
+                body.dark-mode .form-group label {
+                    color: white;
+                }
+            `;
+            document.head.appendChild(darkModeStyles);
+        }
+        
+        // Créer le toggle de thème
+        createThemeToggle();
+
+        // Ajout d'un compteur de visiteurs simulé
+        function addVisitorCounter() {
+            const counter = document.createElement('div');
+            const visits = localStorage.getItem('portfolio-visits') || '0';
+            const newVisits = parseInt(visits) + 1;
+            
+            // Note: Dans cet environnement, localStorage n'est pas disponible
+            // Donc on simule juste un compteur
+            const simulatedVisits = Math.floor(Math.random() * 1000) + 500;
+            
+            counter.innerHTML = `👥 Visiteurs: ${simulatedVisits}`;
+            counter.style.cssText = `
+                position: fixed;
+                bottom: 80px;
+                right: 20px;
+                background: rgba(255, 255, 255, 0.9);
+                padding: 8px 15px;
+                border-radius: 20px;
+                font-size: 0.9rem;
+                color: #333;
+                box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+                z-index: 1000;
+            `;
+            
+            document.body.appendChild(counter);
+        }
+        
+        // Ajouter le compteur de visiteurs
+        setTimeout(addVisitorCounter, 3000);
+
+        // Fonction pour smooth scroll amélioré
+        function smoothScrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.scrollIntoView({ 
+                    behavior: 'smooth', 
+                    block: 'start' 
+                });
+            }
+        }
+
+        // Ajout d'un système de notifications toast
+        function showToast(message, type = 'info') {
+            const toast = document.createElement('div');
+            toast.textContent = message;
+            toast.style.cssText = `
+                position: fixed;
+                top: 100px;
+                right: 20px;
+                background: ${type === 'success' ? '#2ecc71' : type === 'error' ? '#e74c3c' : '#3498db'};
+                color: white;
+                padding: 15px 20px;
+                border-radius: 8px;
+                z-index: 1002;
+                transform: translateX(400px);
+                transition: transform 0.3s ease;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            `;
+            
+            document.body.appendChild(toast);
+            
+            // Animation d'entrée
+            setTimeout(() => {
+                toast.style.transform = 'translateX(0)';
+            }, 100);
+            
+            // Suppression automatique après 3 secondes
+            setTimeout(() => {
+                toast.style.transform = 'translateX(400px)';
+                setTimeout(() => {
+                    document.body.removeChild(toast);
+                }, 300);
+            }, 3000);
+        }
+
+        // Améliorer la soumission du formulaire avec toast
+        const originalFormHandler = document.getElementById('contactForm').onsubmit;
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Utiliser la logique de validation existante...
+            let isValid = true;
+            const formGroups = this.querySelectorAll('.form-group');
+            
+            formGroups.forEach(group => {
+                group.classList.remove('error');
+            });
+            
+            // ... (même logique de validation qu'avant)
+            const nom = document.getElementById('nom');
+            if (!nom.value.trim() || nom.value.trim().length < 2) {
+                nom.parentElement.classList.add('error');
+                isValid = false;
+            }
+            
+            const email = document.getElementById('email');
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!email.value.trim() || !emailRegex.test(email.value)) {
+                email.parentElement.classList.add('error');
+                isValid = false;
+            }
+            
+            const telephone = document.getElementById('telephone');
+            if (telephone.value.trim()) {
+                const phoneRegex = /^[\d\s\-\+\(\)\.]{10,}$/;
+                if (!phoneRegex.test(telephone.value.trim())) {
+                    telephone.parentElement.classList.add('error');
+                    isValid = false;
+                }
+            }
+            
+            const sujet = document.getElementById('sujet');
+            if (!sujet.value) {
+                sujet.parentElement.classList.add('error');
+                isValid = false;
+            }
+            
+            const message = document.getElementById('message');
+            if (!message.value.trim() || message.value.trim().length < 10) {
+                message.parentElement.classList.add('error');
+                isValid = false;
+            }
+            
+            if (!isValid) {
+                showToast('Veuillez corriger les erreurs dans le formulaire', 'error');
+                return;
+            }
+            
+            // Si valide, traitement avec toast
+            const submitBtn = this.querySelector('.submit-btn');
+            const originalText = submitBtn.textContent;
+            
+            submitBtn.textContent = 'Envoi en cours...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                showToast('Message envoyé avec succès !', 'success');
+                this.reset();
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+            }, 1500);
+        });
+
+        console.log('🚀 Portfolio chargé avec succès !');
+        console.log('💡 Astuce: Essayez le code Konami (↑↑↓↓←→←→BA) pour un Easter egg !');
+    </script>
+    <div >Designed by <h3 class="gauche">[Alex GALLEY]</h3>  with HTML CSS JS </div>
+    <div class="droite"><h4> Tous droits réservés 2025 </h4></div>
+
+</body>
+</html> 
